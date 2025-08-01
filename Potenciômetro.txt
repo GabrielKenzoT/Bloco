@@ -1,0 +1,10 @@
+Potenciômetro:
+-Regula um volume de algo de 0 a 1023,
+-Regulação de pressão
+
+
+PWM(Porta com ~)
+-microcontrolador, técnica de regulação de volts
+
+
+Fotoresistor + responsável pela detecção de luz

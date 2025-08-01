@@ -1,0 +1,46 @@
+npm install @react-native-picker/picker
+npm install @react-native-community/slider
+npm install @react-navigation/native
+npm install @react-navigation/stack
+npm install @react-navigation/bottom-tabs
+
+mapa
+npm install react-native-maps
+npm install expo-location
+npm i react-native-gesture-handler
+npx expo install react-native-maps
+npm install react-native-google-places-autocomplete
+npm install react-native-maps-directions
+npm install --save react-native-get-random-values
+
+Banco e fonte
+npm install react-native-flash-message
+
+npm install expo-app-loading
+
+npm install @expo-google-fonts/jost
+
+npm install @react-navigation/native-stack
+
+npm install @react-navigation/drawer
+
+npm install react-native-circular-progress
+
+npm install axios
+
+
+
+npm install -g expo-cli
+
+
+npx create-expo-app@latest appFormularioEcommerce-template blank
+
+
+python app app.py
+
+pip install pymysql #Coloca o nome do banco de dados
+pip install mysqlclient #drier que permite a conexão com o servidor sql
+pip install flask-sqlalchemy #Executa ADS QUEREY
+
+
+AIzaSyCDmu0FO9n5k9HCgkKOTzt7k9TrknmWR4g
